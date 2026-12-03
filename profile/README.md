@@ -57,6 +57,8 @@ ixora is built around [Agno AgentOS](https://docs.agno.com/agent-os/introduction
 
 ```mermaid
 flowchart LR
+    coding["Coding agent<br/>with agent skills"]
+
     subgraph clients["Clients"]
         cli["ixora CLI"]
         mcp["MCP clients"]
@@ -72,6 +74,7 @@ flowchart LR
 
     ibmi["IBM i<br/>SQL and CL commands"]
 
+    coding --> cli
     cli --> api
     mcp --> api
     apps --> api
