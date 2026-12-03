@@ -11,12 +11,12 @@
 </p>
 
 <div align="center">
+  <a href="https://ixora-docs.mintlify.app/home/what-is-ixora">Read Docs</a>
+  &nbsp;·&nbsp;
   <a href="https://github.com/ixora-ai/ixora">ixora</a>
   &nbsp;·&nbsp;
   <a href="https://github.com/ixora-ai/ixora-cli">ixora CLI</a>
 </div>
-
-<!-- TODO: add "Read Docs" to the link row above, with the public docs address, when the docs go out. -->
 
 > [!WARNING]
 > **Experimental project. Not for production use.**
@@ -38,4 +38,4 @@ ixora is also an experiment. The project asks one question: what does it take to
 
 - [**ixora**](https://github.com/ixora-ai/ixora). The runtime: the agent API, the web UI and a Postgres database.
 - [**ixora-cli**](https://github.com/ixora-ai/ixora-cli). The `ixora` CLI, the main surface of the platform. It manages IBM i connections, builds and manages agents, inspects sessions and traces, and sets up schedules.
-<!-- TODO: add a "docs" item with the public docs address when the docs go out. -->
+- [**Docs**](https://ixora-docs.mintlify.app/home/what-is-ixora). Install ixora, connect an IBM i system, and build and run agents.
