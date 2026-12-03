@@ -10,12 +10,13 @@
   <b>A multi-agent runtime for IBM i</b>
 </p>
 
-<p align="center">
+<div align="center">
   <a href="https://github.com/ixora-ai/ixora">ixora</a>
   &nbsp;·&nbsp;
   <a href="https://github.com/ixora-ai/ixora-cli">ixora CLI</a>
-  <!-- TODO: add "Read Docs" with the public docs address when the docs go out. -->
-</p>
+</div>
+
+<!-- TODO: add "Read Docs" to the link row above, with the public docs address, when the docs go out. -->
 
 > [!WARNING]
 > **Experimental project. Not for production use.**
@@ -35,6 +36,6 @@ ixora is also an experiment. The project asks one question: what does it take to
 
 ## Start here
 
-- [**ixora**](https://github.com/ixora-ai/ixora). The runtime: the agent API, the web UI and a Postgres database. You host it in your own cloud or on-prem, and its agents reach IBM i through SQL.
+- [**ixora**](https://github.com/ixora-ai/ixora). The runtime: the agent API, the web UI and a Postgres database.
 - [**ixora-cli**](https://github.com/ixora-ai/ixora-cli). The `ixora` CLI, the main surface of the platform. It manages IBM i connections, builds and manages agents, inspects sessions and traces, and sets up schedules.
 <!-- TODO: add a "docs" item with the public docs address when the docs go out. -->
