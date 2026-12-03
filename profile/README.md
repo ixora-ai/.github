@@ -53,11 +53,11 @@ ixora is built around [Agno AgentOS](https://docs.agno.com/agent-os/introduction
 
 - **Runtime.** A set of containers: the agent API, a web UI, and a Postgres database. The agents run in the agent API, and they reach IBM i over [Mapepire](https://mapepire-ibmi.github.io/).
 - **CLI.** The `ixora` CLI is the main surface of the platform. It is a client of the agent API, and it does every task: it manages IBM i connections, builds and manages agents, inspects sessions and traces, and sets up schedules.
-- **Agent skills.** Skills teach a coding agent how to use the CLI, so that the coding agent can build agents and operate the platform.
+- **Agent skills.** Skills teach a code assistant how to use the CLI, so that the code assistant can build agents and operate the platform.
 
 ```mermaid
 flowchart LR
-    coding["Coding agent<br/>with agent skills"]
+    coding["Code assistant<br/>with agent skills"]
 
     subgraph clients["Clients"]
         cli["ixora CLI"]
@@ -84,9 +84,9 @@ flowchart LR
     agents -- Mapepire --> ibmi
 ```
 
-### Driven by coding agents
+### Driven by code assistants
 
-A coding agent can run a CLI. Because the CLI does every task on the platform, a coding agent can do every task too: it can set up a connection, write and apply an agent, run it, read the trace, and correct the agent. ixora is designed for this. It is a self-hosted agent platform that a person can operate, and that a coding agent can operate for that person.
+A code assistant can run a CLI. Because the CLI does every task on the platform, a code assistant can do every task too: it can set up a connection, write and apply an agent, run it, read the trace, and correct the agent. ixora is designed for this. It is a self-hosted agent platform that a person can operate, and that a code assistant can operate for that person.
 
 ## Declarative data agents: the agent manifest
 
