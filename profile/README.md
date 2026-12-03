@@ -6,7 +6,16 @@
   </picture>
 </p>
 
-<p align="center"><strong>A multi-agent runtime for IBM i</strong></p>
+<p align="center">
+  <b>A multi-agent runtime for IBM i</b>
+</p>
+
+<p align="center">
+  <a href="https://github.com/ixora-ai/ixora">ixora</a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/ixora-ai/ixora-cli">ixora CLI</a>
+  <!-- TODO: add "Read Docs" with the public docs address when the docs go out. -->
+</p>
 
 > [!WARNING]
 > **Experimental project. Not for production use.**
@@ -24,8 +33,8 @@ ixora is a fully functioning, self-hosted agent runtime for IBM i. You build an 
 
 ixora is also an experiment. The project asks one question: what does it take to build an agent runtime for the IBM i system, and what can that runtime look like? ixora is one attempt at an answer.
 
-## Documentation
+## Start here
 
-<!-- TODO: add the public docs address. Planned links: What is Ixora, Quickstart, Build your first agent. -->
-
-The documentation explains how ixora works, how to install it, and how to build an agent.
+- [**ixora**](https://github.com/ixora-ai/ixora). The runtime: the agent API, the web UI and a Postgres database. You host it in your own cloud or on-prem, and its agents reach IBM i through SQL.
+- [**ixora-cli**](https://github.com/ixora-ai/ixora-cli). The `ixora` CLI, the main surface of the platform. It manages IBM i connections, builds and manages agents, inspects sessions and traces, and sets up schedules.
+<!-- TODO: add a "docs" item with the public docs address when the docs go out. -->
