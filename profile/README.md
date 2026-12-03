@@ -8,6 +8,16 @@
 
 <p align="center"><strong>A multi-agent runtime for IBM i</strong></p>
 
+> [!WARNING]
+> **Experimental project. Not for production use.**
+>
+> ixora is an experimental open source project. It is an attempt to build an agent runtime for the IBM i system.
+>
+> - ixora is not designed for production use, and it is not intended for production use. Do not use it to run production workloads, and do not connect it to a production system.
+> - Use ixora to experiment with agentic concepts and to explore them. These concepts include the agent lifecycle, agent identity, authentication, permissions and guardrails.
+> - The software is provided "as is", without warranty of any kind. You use it at your own risk.
+> - The design, the interfaces and the behavior can change at any time, without notice.
+
 <!-- Outline only. Each section has a note on what it covers. The text comes from the "Ixora Org Readme" doc. -->
 
 ## Intro
