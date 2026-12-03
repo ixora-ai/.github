@@ -22,7 +22,7 @@
 
 ## What ixora is
 
-ixora is a fully functioning agent runtime for IBM i. You can build an agent, deploy it, run it against an IBM i system, and manage it. The agents do their work on IBM i through SQL. ixora is built on [Agno AgentOS](https://docs.agno.com/agent-os/introduction).
+ixora is a fully functioning agent runtime for IBM i. You can build an agent, deploy it, run it against an IBM i system, manage it, and integrate it into exisiting workloads and applications. The agents do their work on IBM i through SQL. ixora is built on [Agno AgentOS](https://docs.agno.com/agent-os/introduction).
 
 ixora is also an experiment. The project asks one question: what does it take to build an agent runtime for the IBM i system, and what can that runtime look like? ixora is one attempt at an answer.
 
@@ -38,16 +38,38 @@ To answer the question, the project works through the full agent lifecycle on a 
 ixora works end to end, but it is not a finished product. These are the known limits:
 
 - **The product surface is rough.** The commands, the configuration and the user interface work. They can be much simpler and more consistent than they are today.
-- **Many features are not hardened.** This applies most to how agents are built and to how more than one user is managed.
+- **Many features are not hardened.** This applies most to defining what an agent even is, for ixora agents are "declarative config" 
 - **The scope is wide.** ixora has many features, because the project explores many ideas. Not all of the features are necessary, and some of them can be removed.
-
-## Background
-
-_Where the project came from: the first text-to-SQL agents over Mapepire, then IBM i Services as a typed SQL interface to the system, then ixora as the runtime around agents that use SQL._
 
 ## How it works
 
-_The three parts: the runtime (agent API, web UI, Postgres), the `ixora` CLI, and the agent skills. One diagram._
+ixora is a self-hosted agent runtime. You deploy it in your own cloud or on-prem, and it connects to your IBM i.
+
+### The agent API is the center
+
+ixora is built around [Agno AgentOS](https://docs.agno.com/agent-os/introduction), which gives agents an HTTP API on FastAPI. Every operation on the platform is a call to this API: you create an agent, run it, read its sessions and traces, and schedule it through the API. This is the main design decision of the project. Each of the other parts is a client of the API.
+
+### The parts
+
+- **Runtime.** A set of containers: the agent API, a web UI, and a Postgres database. The agents run in the agent API, and they reach IBM i over [Mapepire](https://mapepire-ibmi.github.io/).
+- **CLI.** The `ixora` CLI is the main surface of the platform. It is a client of the agent API, and it does every task: it manages IBM i connections, builds and manages agents, inspects sessions and traces, and sets up schedules.
+- **Agent skills.** Skills teach a coding agent how to use the CLI, so that the coding agent can build agents and operate the platform.
+
+```mermaid
+flowchart LR
+  coding[Coding agent + skills] --> cli[ixora CLI]
+  you[You] --> cli
+  cli --> api
+  subgraph runtime[ixora runtime: your cloud or on-prem]
+    ui[Web UI] --> api[Agent API]
+    api --> db[(Postgres)]
+  end
+  api -->|Mapepire| ibmi[(IBM i)]
+```
+
+### Driven by coding agents
+
+A coding agent can run a CLI. Because the CLI does every task on the platform, a coding agent can do every task too: it can set up a connection, write and apply an agent, run it, read the trace, and correct the agent. ixora is designed for this. It is a self-hosted agent platform that a person can operate, and that a coding agent can operate for that person.
 
 ## Declarative data agents: the agent manifest
 
@@ -68,6 +90,10 @@ _How people and software reach the agents: the AgentOS API, the MCP endpoint, an
 ## Future directions
 
 _Product direction. Empty in the doc._
+
+## Background
+
+_Where the project came from: the first text-to-SQL agents over Mapepire, then IBM i Services as a typed SQL interface to the system, then ixora as the runtime around agents that use SQL._
 
 ## Links
 
