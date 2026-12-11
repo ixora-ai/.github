@@ -33,20 +33,17 @@ ixora is a self-hosted runtime for agents that work on databases. You write an a
 
 ixora started on IBM i. It began as an attempt to build an agent runtime for the IBM i system, and the same design works for any database that an agent can reach through SQL. The [background](https://ixora-docs.mintlify.app/home/background) page tells that story.
 
-## Quickstart
+## Set it up with a coding agent
 
-Install an instance and the CLI, add a model, connect a database, and run an agent:
+Paste this prompt into a coding agent, such as Claude Code, IBM Bob or Cursor:
 
-```bash
-curl -fsSL https://github.com/ixora-ai/ixora/releases/latest/download/install.sh | sh
-ixora models providers add anthropic
-ixora connections add shop_ro --type postgres --host db.example.com --database shop --user shop_ro
-ixora agents init shop-assistant --source-type postgres
-ixora agents apply ./shop-assistant
-ixora agents run shop-assistant 'Which three products sold the most units?'
+```text
+Set up Ixora on this machine. Download
+https://github.com/ixora-ai/ixora/releases/latest/download/setup.md
+with curl, read the whole file, and follow it exactly.
 ```
 
-The [installation guide](https://ixora-docs.mintlify.app/home/installation) and the [quickstart](https://ixora-docs.mintlify.app/home/quickstart) walk through each step.
+The agent installs the CLI, downloads the latest release into `~/ixora` and starts the instance. It then gives you the commands that create the admin user and sign the CLI in, so you type the admin password yourself. The [installation guide](https://ixora-docs.mintlify.app/home/installation) covers the other ways to install, and the [quickstart](https://ixora-docs.mintlify.app/home/quickstart) takes you from a running instance to your first agent.
 
 ## Where to go next
 
