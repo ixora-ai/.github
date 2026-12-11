@@ -48,5 +48,6 @@ The agent installs the CLI, downloads the latest release into `~/ixora` and star
 ## Where to go next
 
 - [**Build your first agent**](https://ixora-docs.mintlify.app/guides/build/first-agent): write SQL tools, preview the change, and apply it.
+- [**Dash**](https://github.com/ixora-ai/ixora-dash): a demo data team for ixora, with an Analyst and an Engineer agent that answer questions about a sample company in Postgres.
 - [**Cookbook**](https://github.com/ixora-ai/cookbook): example agents and teams for Postgres, MySQL and SQLite.
 - [**IBM i examples**](https://github.com/ixora-ai/ibmi-examples): example agents and a team for IBM i.
