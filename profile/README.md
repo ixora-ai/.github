@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <b>A multi-agent runtime for IBM i</b>
+  <b>A multi-agent runtime for databases</b>
 </p>
 
 <div align="center">
