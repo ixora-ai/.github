@@ -29,9 +29,9 @@
 
 ## What ixora is
 
-ixora is a self-hosted runtime for agents that work on databases. You write an agent as a YAML manifest that names its databases, its SQL tools and its instructions, apply it with the `ixora` CLI, and then run it, schedule it and manage it on your own instance. Agents work through SQL, so the database login an agent uses decides what it can read and change. ixora works with Postgres, MySQL, SQLite, IBM i and [more databases](https://ixora-docs.mintlify.app/features/supported-databases), and it is built on [Agno AgentOS](https://docs.agno.com/agent-os/introduction).
+ixora is a fully functioning, self-hosted agent runtime for databases. With it you can build an agent, deploy it, run it against the databases your applications already use, and manage it as it becomes part of your existing workloads. The agents do their work through SQL, which is why ixora can work with Postgres, MySQL, SQLite, IBM i and [many other databases](https://ixora-docs.mintlify.app/features/supported-databases). ixora is built on [Agno AgentOS](https://docs.agno.com/agent-os/introduction).
 
-ixora started on IBM i. It began as an attempt to build an agent runtime for the IBM i system, and the same design works for any database that an agent can reach through SQL. The [background](https://ixora-docs.mintlify.app/home/background) page tells that story.
+ixora is also an experiment, and it started on IBM i. The project began with one question: what does it take to build an agent runtime for the IBM i system, and what could that runtime look like? The answer turned out not to depend on IBM i, so ixora now asks the same question about databases in general. The [background](https://ixora-docs.mintlify.app/home/background) page tells the full story.
 
 ## Set it up with a coding agent
 
