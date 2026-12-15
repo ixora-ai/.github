@@ -32,9 +32,9 @@
 
 ## What ixora is
 
-ixora is a fully functioning, self-hosted agent runtime for databases. With it you can build an agent, deploy it, run it against the databases your applications already use, and manage it as it becomes part of your existing workloads. The agents do their work through SQL, which is why ixora can work with Postgres, MySQL, SQLite, IBM i and [many other databases](https://ixora-docs.mintlify.app/features/supported-databases). ixora is built on [Agno AgentOS](https://docs.agno.com/agent-os/introduction).
+ixora is an open source, self-hosted agent runtime for databases. It covers the full agent lifecycle: building an agent, deploying it, running it against the databases that applications already use, and managing it once it becomes part of everyday workloads. ixora's agents do their work through SQL, so they can work with Postgres, MySQL, SQLite, IBM i and [many other databases](https://ixora-docs.mintlify.app/features/supported-databases). ixora is built on [Agno AgentOS](https://docs.agno.com/agent-os/introduction).
 
-ixora is also an experiment, and it started on IBM i. The project began with one question: what does it take to build an agent runtime for the IBM i system, and what could that runtime look like? ixora now asks the same question about databases in general. The [background](https://ixora-docs.mintlify.app/home/background) page tells the full story.
+ixora is also an experiment. It started as a project for IBM i, with a single question: what would it take to build a runtime where agents do meaningful work on an enterprise system like IBM i and Db2 for i? ixora now asks the same question about databases in general. The [background](https://ixora-docs.mintlify.app/home/background) page tells the full story.
 
 ## Set it up with a coding agent
 
@@ -46,7 +46,8 @@ https://github.com/ixora-ai/ixora/releases/latest/download/setup.md
 with curl, read the whole file, and follow it exactly.
 ```
 
-The agent installs the CLI, downloads the latest release into `~/ixora` and starts the instance. It then gives you the commands that create the admin user and sign the CLI in, so you type the admin password yourself. The [installation guide](https://ixora-docs.mintlify.app/home/installation) covers the other ways to install, and the [quickstart](https://ixora-docs.mintlify.app/home/quickstart) takes you from a running instance to your first agent.
+- [installation guide](https://ixora-docs.mintlify.app/home/installation) covers the other ways to install
+- [quickstart](https://ixora-docs.mintlify.app/home/quickstart) takes you through your first agent.
 
 ## Where to go next
 
